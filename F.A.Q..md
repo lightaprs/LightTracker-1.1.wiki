@@ -24,7 +24,7 @@ Basic differences between LightAPRS and LightTracker:
 - LightTracker does not need to configure Board Manager (such as MightyCore) for Arduino.
 - LightTracker has a better regulator (wider input voltage range) 
 
-![](https://github.com/lightaprs/LightTracker-1.0/raw/main/images/lighttracker-b-radio-module-small.jpg)
+![image](https://github.com/user-attachments/assets/3e8a9cfb-2806-4304-86f8-13a548dad676)
 
 **Q. What is Pico Balloon?**
 
